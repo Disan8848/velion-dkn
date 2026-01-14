@@ -3,7 +3,7 @@
 namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
-use App\Models\KnowledgeItemDB as KnowledgeItem;
+use App\Models\KnowledgeItem;
 use App\Models\User;
 use App\Models\Project;
 use App\Models\Tag;

@@ -2,7 +2,7 @@
 
 namespace App\Policies;
 
-use App\Models\KnowledgeItemDB as KnowledgeItem;
+use App\Models\KnowledgeItem;
 use App\Models\User;
 use Illuminate\Auth\Access\Response;
 

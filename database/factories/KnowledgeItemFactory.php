@@ -5,8 +5,7 @@ namespace Database\Factories;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 /**
- * @extends \Illuminate\Database\Eloquent\Factories\Factory<\App\Models\KnowledgeItemDB>
- * @author Disan Basnet
+ * @extends \Illuminate\Database\Eloquent\Factories\Factory<\App\Models\KnowledgeItem>
  */
 class KnowledgeItemFactory extends Factory
 {

@@ -1,12 +1,7 @@
 <?php
+
 /**
- * KnowledgeItem Model
- * 
  * @author Disan Basnet
- * @copyright 2024 Disan Basnet
- * 
- * This code is proprietary and confidential.
- * Unauthorized copying, modification, or distribution is strictly prohibited.
  */
 
 namespace App\Models;
@@ -17,7 +12,7 @@ use Illuminate\Database\Eloquent\SoftDeletes;
 use App\Models\RecommendationFeedback;
 
 
-class KnowledgeItemDB extends Model
+class KnowledgeItem extends Model
 {
     use HasFactory, SoftDeletes;
 
@@ -119,13 +114,13 @@ class KnowledgeItemDB extends Model
     // Parent Knowledge Item
     public function parent()
     {
-        return $this->belongsTo(KnowledgeItemDB::class, 'parent_id');
+        return $this->belongsTo(KnowledgeItem::class, 'parent_id');
     }
 
     // Children Knowledge Items
     public function children()
     {
-        return $this->hasMany(KnowledgeItemDB::class, 'parent_id');
+        return $this->hasMany(KnowledgeItem::class, 'parent_id');
     }
 
     // Tags
@@ -144,7 +139,7 @@ class KnowledgeItemDB extends Model
         return $this->hasMany(\App\Models\AuditLog::class);
     }
 
-    // @author Disan Basnet
+    // app/Models/KnowledgeItem.php
     protected $casts = [
         'published_at' => 'datetime',
         'reviewed_at' => 'datetime',

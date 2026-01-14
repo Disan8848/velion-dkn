@@ -3,7 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
-use App\Models\KnowledgeItemDB as KnowledgeItem;
+use App\Models\KnowledgeItem;
 
 class KnowledgeReviewController extends Controller
 {

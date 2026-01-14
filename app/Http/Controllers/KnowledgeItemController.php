@@ -2,7 +2,7 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\KnowledgeItemDB as KnowledgeItem;
+use App\Models\KnowledgeItem;
 use App\Models\Project;
 use App\Models\Client;
 use App\Models\RegionOffice;

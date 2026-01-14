@@ -3,7 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
-use App\Models\KnowledgeItemDB as KnowledgeItem;
+use App\Models\KnowledgeItem;
 use Illuminate\Support\Facades\Auth;
 
 class KnowledgeItemWorkflowController extends Controller
